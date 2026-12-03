@@ -16,7 +16,7 @@ I've worked across very different industries: medical analytics and portals, uni
 
 - Where it started: Logo → Pascal → FORTRAN 66 → Delphi → C++ → C# 2.0 → PHP (up to 7)
 - Recently: Flutter apps with Riverpod and Firebase
-- Lately: TypeScript tools and plugins for my own workflow (Obsidian ↔ Google Tasks)
+- Now: full-stack development, plus designing and running the whole infrastructure, from server setup to Docker and CI/CD pipelines
 - Before: head of a web department, 18 sites, hiring and processes
 - MSc in Engineering · Russian, English, learning Swedish
 
